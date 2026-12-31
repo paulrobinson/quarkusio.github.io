@@ -2,6 +2,54 @@
 <urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
     <url>
+        <loc>https://quarkus.io/cves/detail/cve-2024-12225/</loc>
+        <lastmod>2026-12-31T10:02:07.077532419Z</lastmod>
+    </url>
+    <url>
+        <loc>https://quarkus.io/cves/detail/cve-2026-12894/</loc>
+        <lastmod>2026-12-31T10:02:07.077516801Z</lastmod>
+    </url>
+    <url>
+        <loc>https://quarkus.io/cves/detail/cve-2026-87742/</loc>
+        <lastmod>2026-12-31T10:02:07.077502668Z</lastmod>
+    </url>
+    <url>
+        <loc>https://quarkus.io/cves/detail/cve-2026-87743/</loc>
+        <lastmod>2026-12-31T10:02:07.077488873Z</lastmod>
+    </url>
+    <url>
+        <loc>https://quarkus.io/cves/detail/cve-2026-93432/</loc>
+        <lastmod>2026-12-31T10:02:07.077473477Z</lastmod>
+    </url>
+    <url>
+        <loc>https://quarkus.io/cves/detail/cve-2026-94449/</loc>
+        <lastmod>2026-12-31T10:02:07.077459451Z</lastmod>
+    </url>
+    <url>
+        <loc>https://quarkus.io/cves/detail/cve-2026-94451/</loc>
+        <lastmod>2026-12-31T10:02:07.07744538Z</lastmod>
+    </url>
+    <url>
+        <loc>https://quarkus.io/cves/detail/cve-2026-87744/</loc>
+        <lastmod>2026-12-31T10:02:07.077431037Z</lastmod>
+    </url>
+    <url>
+        <loc>https://quarkus.io/cves/detail/cve-2026-107912/</loc>
+        <lastmod>2026-12-31T10:02:07.077416434Z</lastmod>
+    </url>
+    <url>
+        <loc>https://quarkus.io/cves/detail/cve-2026-121837/</loc>
+        <lastmod>2026-12-31T10:02:07.077400901Z</lastmod>
+    </url>
+    <url>
+        <loc>https://quarkus.io/cves/detail/cve-2026-133200/</loc>
+        <lastmod>2026-12-31T10:02:07.07738062Z</lastmod>
+    </url>
+    <url>
+        <loc>https://quarkus.io/cves/detail/cve-2026-127106/</loc>
+        <lastmod>2026-12-31T10:02:07.077346213Z</lastmod>
+    </url>
+    <url>
         <loc>https://quarkus.io/guides/writing-native-applications-tips/</loc>
         <lastmod>2026-12-09T21:16:02Z</lastmod>
     </url>
@@ -1191,427 +1239,427 @@
     </url>
     <url>
         <loc>https://quarkus.io/author/ozangunalp/</loc>
-        <lastmod>2026-12-30T10:11:01.931697936Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.077312645Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/gansheer/</loc>
-        <lastmod>2026-12-30T10:11:01.931656098Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.077300662Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/kdubois/</loc>
-        <lastmod>2026-12-30T10:11:01.931614981Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.077288246Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/ricardozanini/</loc>
-        <lastmod>2026-12-30T10:11:01.931570738Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.077274966Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/eng-fouad/</loc>
-        <lastmod>2026-12-30T10:11:01.931527366Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.077260553Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/fabiobrz/</loc>
-        <lastmod>2026-12-30T10:11:01.931486299Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.077247907Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/ehsavoie/</loc>
-        <lastmod>2026-12-30T10:11:01.931443128Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.077234987Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/fromage/</loc>
-        <lastmod>2026-12-30T10:11:01.931399296Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.07722268Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/fjuma/</loc>
-        <lastmod>2026-12-30T10:11:01.931354642Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.077210107Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/maeste/</loc>
-        <lastmod>2026-12-30T10:11:01.931284952Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.077194155Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/lmolteni/</loc>
-        <lastmod>2026-12-30T10:11:01.931239417Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.077180714Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/mmaler/</loc>
-        <lastmod>2026-12-30T10:11:01.931195334Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.077156616Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/iocanel/</loc>
-        <lastmod>2026-12-30T10:11:01.931151622Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.077138037Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/tsegismont/</loc>
-        <lastmod>2026-12-30T10:11:01.931092201Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.077119026Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/melloware/</loc>
-        <lastmod>2026-12-30T10:11:01.931046796Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.077100117Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/jmartisk/</loc>
-        <lastmod>2026-12-30T10:11:01.931000209Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.077081495Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/mariofusco/</loc>
-        <lastmod>2026-12-30T10:11:01.930951006Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.07706217Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/eddiecarpenter/</loc>
-        <lastmod>2026-12-30T10:11:01.930887467Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.07703849Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/karesti/</loc>
-        <lastmod>2026-12-30T10:11:01.930841792Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.077014728Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/markobekhta/</loc>
-        <lastmod>2026-12-30T10:11:01.93079276Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.077001436Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/iyanev/</loc>
-        <lastmod>2026-12-30T10:11:01.93075053Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.076988836Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/dodalovicgran/</loc>
-        <lastmod>2026-12-30T10:11:01.930709073Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.076975581Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/sberyozkin/</loc>
-        <lastmod>2026-12-30T10:11:01.930668787Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.076962377Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/andreatp/</loc>
-        <lastmod>2026-12-30T10:11:01.930626939Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.076949943Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/yrodiere/</loc>
-        <lastmod>2026-12-30T10:11:01.930582716Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.076937703Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/christophd/</loc>
-        <lastmod>2026-12-30T10:11:01.930538353Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.076924327Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/zakkak/</loc>
-        <lastmod>2026-12-30T10:11:01.93049941Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.076911602Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/fbricon/</loc>
-        <lastmod>2026-12-30T10:11:01.930460467Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.076899138Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/adietish/</loc>
-        <lastmod>2026-12-30T10:11:01.93041392Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.076887169Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/brunobat/</loc>
-        <lastmod>2026-12-30T10:11:01.930375788Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.076874808Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/rtoyonag/</loc>
-        <lastmod>2026-12-30T10:11:01.930315956Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.076861923Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/lthon/</loc>
-        <lastmod>2026-12-30T10:11:01.930275971Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.076849836Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/karm/</loc>
-        <lastmod>2026-12-30T10:11:01.930236878Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.076837783Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/hcummins/</loc>
-        <lastmod>2026-12-30T10:11:01.930194689Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.076825212Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/fgregorio/</loc>
-        <lastmod>2026-12-30T10:11:01.930153251Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.076812257Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/jhe/</loc>
-        <lastmod>2026-12-30T10:11:01.930114228Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.076799829Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/ssprenger/</loc>
-        <lastmod>2026-12-30T10:11:01.930074253Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.076786399Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/julgus/</loc>
-        <lastmod>2026-12-30T10:11:01.930036823Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.076773708Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/sshaaf/</loc>
-        <lastmod>2026-12-30T10:11:01.929996798Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.076761115Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/radcortez/</loc>
-        <lastmod>2026-12-30T10:11:01.92994968Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.076748507Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/jyterrien/</loc>
-        <lastmod>2026-12-30T10:11:01.92990692Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.076735276Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/vazirim/</loc>
-        <lastmod>2026-12-30T10:11:01.929865282Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.076722334Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/aavarghese/</loc>
-        <lastmod>2026-12-30T10:11:01.929828212Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.076709325Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/gwenneg/</loc>
-        <lastmod>2026-12-30T10:11:01.929791203Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.07669625Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/felipewind/</loc>
-        <lastmod>2026-12-30T10:11:01.929751529Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.076683753Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/aazores/</loc>
-        <lastmod>2026-12-30T10:11:01.929712004Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.076670966Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/bmeseguer/</loc>
-        <lastmod>2026-12-30T10:11:01.9296723Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.076658288Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/alchen/</loc>
-        <lastmod>2026-12-30T10:11:01.929632255Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.076645467Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/rgrunber/</loc>
-        <lastmod>2026-12-30T10:11:01.929590497Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.076630733Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/edeandrea/</loc>
-        <lastmod>2026-12-30T10:11:01.929545402Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.076618035Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/cmoulliard/</loc>
-        <lastmod>2026-12-30T10:11:01.929499125Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.076602869Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/aureamunoz/</loc>
-        <lastmod>2026-12-30T10:11:01.929459411Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.076589694Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/bennetelli/</loc>
-        <lastmod>2026-12-30T10:11:01.929419546Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.076576495Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/mjurc/</loc>
-        <lastmod>2026-12-30T10:11:01.929379962Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.076563742Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/galderz/</loc>
-        <lastmod>2026-12-30T10:11:01.929316884Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.076550888Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/sgehwolf/</loc>
-        <lastmod>2026-12-30T10:11:01.929275907Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.076538143Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/mmusgrov/</loc>
-        <lastmod>2026-12-30T10:11:01.929235251Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.076525558Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/vsevel/</loc>
-        <lastmod>2026-12-30T10:11:01.929194595Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.0765125Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/dbrintzi/</loc>
-        <lastmod>2026-12-30T10:11:01.92915449Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.076500302Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/mperezco/</loc>
-        <lastmod>2026-12-30T10:11:01.92911234Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.076487221Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/jcarvaja/</loc>
-        <lastmod>2026-12-30T10:11:01.929070913Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.076473704Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/ynojima/</loc>
-        <lastmod>2026-12-30T10:11:01.929031689Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.076459632Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/ebullient/</loc>
-        <lastmod>2026-12-30T10:11:01.928991955Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.076433333Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/abattagl/</loc>
-        <lastmod>2026-12-30T10:11:01.928933916Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.07641294Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/lmathieu/</loc>
-        <lastmod>2026-12-30T10:11:01.928894532Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.076391009Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/gastaldi/</loc>
-        <lastmod>2026-12-30T10:11:01.928855069Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.076349628Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/csplinter/</loc>
-        <lastmod>2026-12-30T10:11:01.928815014Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.076328709Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/phillipkruger/</loc>
-        <lastmod>2026-12-30T10:11:01.928774748Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.076307495Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/jfalkner/</loc>
-        <lastmod>2026-12-30T10:11:01.928735174Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.076287Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/jbeck/</loc>
-        <lastmod>2026-12-30T10:11:01.928680832Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.076264804Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/dplatz/</loc>
-        <lastmod>2026-12-30T10:11:01.928638723Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.076251105Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/geoand/</loc>
-        <lastmod>2026-12-30T10:11:01.92859957Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.076238253Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/mmascia/</loc>
-        <lastmod>2026-12-30T10:11:01.928558382Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.076224813Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/azerr/</loc>
-        <lastmod>2026-12-30T10:11:01.928519169Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.076211179Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/hubertlewandowski/</loc>
-        <lastmod>2026-12-30T10:11:01.928478844Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.076197811Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/jeffmaury/</loc>
-        <lastmod>2026-12-30T10:11:01.928436274Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.076183865Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/ge0ffrey/</loc>
-        <lastmod>2026-12-30T10:11:01.928395597Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.076170006Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/michalszynkiewicz/</loc>
-        <lastmod>2026-12-30T10:11:01.92835447Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.076154877Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/adamevin/</loc>
-        <lastmod>2026-12-30T10:11:01.92829565Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.076135953Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/jclingan/</loc>
-        <lastmod>2026-12-30T10:11:01.928248983Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.076111133Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/cesarsaavedra/</loc>
-        <lastmod>2026-12-30T10:11:01.928207054Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.076090615Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/maxandersen/</loc>
-        <lastmod>2026-12-30T10:11:01.928163843Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.076068456Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/dakwon/</loc>
-        <lastmod>2026-12-30T10:11:01.928121173Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.076049159Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/ewittman/</loc>
-        <lastmod>2026-12-30T10:11:01.928074686Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.076026464Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/gmorling/</loc>
-        <lastmod>2026-12-30T10:11:01.928019873Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.0759901Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/kkhan/</loc>
-        <lastmod>2026-12-30T10:11:01.92797559Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.075972228Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/jcobb/</loc>
-        <lastmod>2026-12-30T10:11:01.92793773Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.075953319Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/stalep/</loc>
-        <lastmod>2026-12-30T10:11:01.927900079Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.075935034Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/alexeyloubyansky/</loc>
-        <lastmod>2026-12-30T10:11:01.927856828Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.075914762Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/kenfinnigan/</loc>
-        <lastmod>2026-12-30T10:11:01.927789201Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.075890843Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/cescoffier/</loc>
-        <lastmod>2026-12-30T10:11:01.927741632Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.07587771Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/johara/</loc>
-        <lastmod>2026-12-30T10:11:01.927692991Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.075864909Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/jbonofre/</loc>
-        <lastmod>2026-12-30T10:11:01.92764473Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.075852143Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/mkouba/</loc>
-        <lastmod>2026-12-30T10:11:01.927597472Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.075839314Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/sdouglas/</loc>
-        <lastmod>2026-12-30T10:11:01.927552067Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.075826495Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/sstark/</loc>
-        <lastmod>2026-12-30T10:11:01.927505489Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.075813456Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/kjq/</loc>
-        <lastmod>2026-12-30T10:11:01.927459683Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.075800437Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/julee/</loc>
-        <lastmod>2026-12-30T10:11:01.927415601Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.075787062Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/dmlloyd/</loc>
-        <lastmod>2026-12-30T10:11:01.92736735Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.075773563Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/dandreadis/</loc>
-        <lastmod>2026-12-30T10:11:01.927296849Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.075760388Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/leydenquarkus/</loc>
-        <lastmod>2026-12-30T10:11:01.927232217Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.075746956Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/sannegrinovero/</loc>
-        <lastmod>2026-12-30T10:11:01.927183717Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.075733052Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/gsmet/</loc>
-        <lastmod>2026-12-30T10:11:01.927135105Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.075719581Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/ebernard/</loc>
-        <lastmod>2026-12-30T10:11:01.92708411Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.075705826Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/fnigro/</loc>
-        <lastmod>2026-12-30T10:11:01.927032473Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.075690634Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/author/alesj/</loc>
-        <lastmod>2026-12-30T10:11:01.926942394Z</lastmod>
+        <lastmod>2026-12-31T10:02:07.075638248Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/quarkus-4-0-2-1-released/</loc>
@@ -15966,54 +16014,6 @@
         <lastmod>2026-08-24T10:17:00Z</lastmod>
     </url>
     <url>
-        <loc>https://quarkus.io/cves/detail/cve-2024-12225/</loc>
-        <lastmod>2026-12-30T10:11:01.932277622Z</lastmod>
-    </url>
-    <url>
-        <loc>https://quarkus.io/cves/detail/cve-2026-12894/</loc>
-        <lastmod>2026-12-30T10:11:01.932230093Z</lastmod>
-    </url>
-    <url>
-        <loc>https://quarkus.io/cves/detail/cve-2026-87742/</loc>
-        <lastmod>2026-12-30T10:11:01.932179238Z</lastmod>
-    </url>
-    <url>
-        <loc>https://quarkus.io/cves/detail/cve-2026-87743/</loc>
-        <lastmod>2026-12-30T10:11:01.932129024Z</lastmod>
-    </url>
-    <url>
-        <loc>https://quarkus.io/cves/detail/cve-2026-93432/</loc>
-        <lastmod>2026-12-30T10:11:01.93207888Z</lastmod>
-    </url>
-    <url>
-        <loc>https://quarkus.io/cves/detail/cve-2026-94449/</loc>
-        <lastmod>2026-12-30T10:11:01.932029126Z</lastmod>
-    </url>
-    <url>
-        <loc>https://quarkus.io/cves/detail/cve-2026-94451/</loc>
-        <lastmod>2026-12-30T10:11:01.931982238Z</lastmod>
-    </url>
-    <url>
-        <loc>https://quarkus.io/cves/detail/cve-2026-87744/</loc>
-        <lastmod>2026-12-30T10:11:01.931934188Z</lastmod>
-    </url>
-    <url>
-        <loc>https://quarkus.io/cves/detail/cve-2026-107912/</loc>
-        <lastmod>2026-12-30T10:11:01.9318872Z</lastmod>
-    </url>
-    <url>
-        <loc>https://quarkus.io/cves/detail/cve-2026-121837/</loc>
-        <lastmod>2026-12-30T10:11:01.931839972Z</lastmod>
-    </url>
-    <url>
-        <loc>https://quarkus.io/cves/detail/cve-2026-133200/</loc>
-        <lastmod>2026-12-30T10:11:01.931792343Z</lastmod>
-    </url>
-    <url>
-        <loc>https://quarkus.io/cves/detail/cve-2026-127106/</loc>
-        <lastmod>2026-12-30T10:11:01.931745214Z</lastmod>
-    </url>
-    <url>
         <loc>https://quarkus.io/cves/</loc>
         <lastmod>2026-12-11T17:02:44Z</lastmod>
     </url>
@@ -16231,727 +16231,727 @@
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/newsletter/</loc>
-        <lastmod>2026-12-30T10:12:39.618493127Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463451612Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/developer-experience/</loc>
-        <lastmod>2026-12-30T10:12:39.618512724Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.46346761Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/webassembly/</loc>
-        <lastmod>2026-12-30T10:12:39.618521711Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463472767Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/benchmarking/</loc>
-        <lastmod>2026-12-30T10:12:39.618531429Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463477584Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/release/</loc>
-        <lastmod>2026-12-30T10:12:39.618538843Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463481834Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/aot/</loc>
-        <lastmod>2026-12-30T10:12:39.618546207Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.46348591Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/intellij/</loc>
-        <lastmod>2026-12-30T10:12:39.61855339Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463490344Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/react/</loc>
-        <lastmod>2026-12-30T10:12:39.618560864Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463494427Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/redis/</loc>
-        <lastmod>2026-12-30T10:12:39.618567997Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463498393Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/mutiny/</loc>
-        <lastmod>2026-12-30T10:12:39.61857456Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463502603Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/crud/</loc>
-        <lastmod>2026-12-30T10:12:39.618582475Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463511009Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/contribution/</loc>
-        <lastmod>2026-12-30T10:12:39.618589307Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463515343Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/java/</loc>
-        <lastmod>2026-12-30T10:12:39.61859627Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463520228Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/elasticsearch/</loc>
-        <lastmod>2026-12-30T10:12:39.618603985Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463524554Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/camel/</loc>
-        <lastmod>2026-12-30T10:12:39.618611338Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463528844Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/games/</loc>
-        <lastmod>2026-12-30T10:12:39.618618562Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463533036Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/rag/</loc>
-        <lastmod>2026-12-30T10:12:39.618625736Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463537055Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/api/</loc>
-        <lastmod>2026-12-30T10:12:39.618632558Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463541046Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/agentic/</loc>
-        <lastmod>2026-12-30T10:12:39.618639942Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463545351Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/avro/</loc>
-        <lastmod>2026-12-30T10:12:39.618647376Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.46354935Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/announcement/</loc>
-        <lastmod>2026-12-30T10:12:39.618654409Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463553659Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/chicory/</loc>
-        <lastmod>2026-12-30T10:12:39.618661483Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463557647Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/images/</loc>
-        <lastmod>2026-12-30T10:12:39.618668726Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463561499Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/cache/</loc>
-        <lastmod>2026-12-30T10:12:39.618675879Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463565293Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/openapi/</loc>
-        <lastmod>2026-12-30T10:12:39.618682762Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463569216Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/dev-ui/</loc>
-        <lastmod>2026-12-30T10:12:39.618689304Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463573085Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/howto/</loc>
-        <lastmod>2026-12-30T10:12:39.618696338Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463577028Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/documentation/</loc>
-        <lastmod>2026-12-30T10:12:39.618705685Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463581196Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/testing/</loc>
-        <lastmod>2026-12-30T10:12:39.618712578Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463585155Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/streams/</loc>
-        <lastmod>2026-12-30T10:12:39.618721335Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463589607Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/ai/</loc>
-        <lastmod>2026-12-30T10:12:39.618728688Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463593562Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/cdi/</loc>
-        <lastmod>2026-12-30T10:12:39.618735711Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.46359799Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/monitoring/</loc>
-        <lastmod>2026-12-30T10:12:39.618742695Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463602104Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/javascript/</loc>
-        <lastmod>2026-12-30T10:12:39.618749958Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463606145Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/grpc/</loc>
-        <lastmod>2026-12-30T10:12:39.618756891Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463610135Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/messaging/</loc>
-        <lastmod>2026-12-30T10:12:39.618764275Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463614117Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/angular/</loc>
-        <lastmod>2026-12-30T10:12:39.618771669Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463618606Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/profiling/</loc>
-        <lastmod>2026-12-30T10:12:39.618778912Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463622632Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/cassandra/</loc>
-        <lastmod>2026-12-30T10:12:39.618786406Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463626441Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/kafka/</loc>
-        <lastmod>2026-12-30T10:12:39.618794602Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463630412Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/jetbrains/</loc>
-        <lastmod>2026-12-30T10:12:39.618802467Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463634348Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/integration/</loc>
-        <lastmod>2026-12-30T10:12:39.618809901Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463638352Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/logging/</loc>
-        <lastmod>2026-12-30T10:12:39.618817475Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463642342Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/cloudwatch/</loc>
-        <lastmod>2026-12-30T10:12:39.618824818Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463646286Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/gui/</loc>
-        <lastmod>2026-12-30T10:12:39.618831912Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463650342Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/jlama/</loc>
-        <lastmod>2026-12-30T10:12:39.618839015Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463654216Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/metrics/</loc>
-        <lastmod>2026-12-30T10:12:39.618845427Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463658331Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/resteasy/</loc>
-        <lastmod>2026-12-30T10:12:39.618851769Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463663143Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/quarkus-mcp-server/</loc>
-        <lastmod>2026-12-30T10:12:39.618860616Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463667496Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/demos/</loc>
-        <lastmod>2026-12-30T10:12:39.618867128Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463671309Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/dpop/</loc>
-        <lastmod>2026-12-30T10:12:39.61887371Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.46367537Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/extension/</loc>
-        <lastmod>2026-12-30T10:12:39.618880422Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463679546Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/conference/</loc>
-        <lastmod>2026-12-30T10:12:39.618887175Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463683607Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/fault-tolerance/</loc>
-        <lastmod>2026-12-30T10:12:39.618894239Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463687456Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/debezium/</loc>
-        <lastmod>2026-12-30T10:12:39.618901041Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463691379Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/openshift/</loc>
-        <lastmod>2026-12-30T10:12:39.618908305Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463695315Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/hibernate/</loc>
-        <lastmod>2026-12-30T10:12:39.618915248Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463699275Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/smallrye/</loc>
-        <lastmod>2026-12-30T10:12:39.61892173Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463703224Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/local-inference/</loc>
-        <lastmod>2026-12-30T10:12:39.618928232Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463708593Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/cloud-native/</loc>
-        <lastmod>2026-12-30T10:12:39.618934945Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463712678Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/search/</loc>
-        <lastmod>2026-12-30T10:12:39.618941086Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.46371649Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/cve/</loc>
-        <lastmod>2026-12-30T10:12:39.618947959Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463720573Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/library/</loc>
-        <lastmod>2026-12-30T10:12:39.618954351Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463725056Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/arc/</loc>
-        <lastmod>2026-12-30T10:12:39.618962106Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463728902Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/rss/</loc>
-        <lastmod>2026-12-30T10:12:39.618969068Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463732601Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/feature/</loc>
-        <lastmod>2026-12-30T10:12:39.618975591Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463736385Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/web/</loc>
-        <lastmod>2026-12-30T10:12:39.618982534Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463740209Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/native/</loc>
-        <lastmod>2026-12-30T10:12:39.618989216Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463744011Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/graalvm/</loc>
-        <lastmod>2026-12-30T10:12:39.618995678Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463747774Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/guardrails/</loc>
-        <lastmod>2026-12-30T10:12:39.61900208Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463751921Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/pgo/</loc>
-        <lastmod>2026-12-30T10:12:39.619009534Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463756236Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/event/</loc>
-        <lastmod>2026-12-30T10:12:39.619015896Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463760263Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/graphql/</loc>
-        <lastmod>2026-12-30T10:12:39.619021978Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463764412Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/mtls/</loc>
-        <lastmod>2026-12-30T10:12:39.619028279Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463769238Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/chatgpt/</loc>
-        <lastmod>2026-12-30T10:12:39.619034972Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463773184Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/arm/</loc>
-        <lastmod>2026-12-30T10:12:39.619041123Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463776888Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/websockets/</loc>
-        <lastmod>2026-12-30T10:12:39.619047225Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463780964Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/migrate-spring-to-quarkus/</loc>
-        <lastmod>2026-12-30T10:12:39.619054619Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463785421Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/website/</loc>
-        <lastmod>2026-12-30T10:12:39.61906081Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463789336Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/testcontainers/</loc>
-        <lastmod>2026-12-30T10:12:39.619067553Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463793458Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/amqp/</loc>
-        <lastmod>2026-12-30T10:12:39.619074977Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463797336Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/data-mapping/</loc>
-        <lastmod>2026-12-30T10:12:39.61908201Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463801323Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/unleash/</loc>
-        <lastmod>2026-12-30T10:12:39.619088332Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463805416Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/stork/</loc>
-        <lastmod>2026-12-30T10:12:39.619094604Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.46380935Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/apicurio/</loc>
-        <lastmod>2026-12-30T10:12:39.619100875Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463813985Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/agents/</loc>
-        <lastmod>2026-12-30T10:12:39.61910875Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463818017Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/quarkiverse/</loc>
-        <lastmod>2026-12-30T10:12:39.619125221Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463822298Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/infinispan/</loc>
-        <lastmod>2026-12-30T10:12:39.619132585Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463826264Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/framework/</loc>
-        <lastmod>2026-12-30T10:12:39.619139568Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463830072Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/neo4j/</loc>
-        <lastmod>2026-12-30T10:12:39.619146641Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.46383398Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/user-story/</loc>
-        <lastmod>2026-12-30T10:12:39.619153794Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463837903Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/smallrye-stork/</loc>
-        <lastmod>2026-12-30T10:12:39.619160838Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463842107Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/persistence/</loc>
-        <lastmod>2026-12-30T10:12:39.61916753Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463845864Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/opentelemetry/</loc>
-        <lastmod>2026-12-30T10:12:39.619174864Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463850142Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/ubi/</loc>
-        <lastmod>2026-12-30T10:12:39.619181687Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463853865Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/config/</loc>
-        <lastmod>2026-12-30T10:12:39.619188499Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463858818Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/kubernetes/</loc>
-        <lastmod>2026-12-30T10:12:39.619195723Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463862812Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/data/</loc>
-        <lastmod>2026-12-30T10:12:39.619202636Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463866662Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/debugger/</loc>
-        <lastmod>2026-12-30T10:12:39.619210531Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463870605Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/oauth2/</loc>
-        <lastmod>2026-12-30T10:12:39.619217644Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463874642Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/atlasmap/</loc>
-        <lastmod>2026-12-30T10:12:39.619224787Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463878566Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/cloud/</loc>
-        <lastmod>2026-12-30T10:12:39.61923163Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463882761Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/spring/</loc>
-        <lastmod>2026-12-30T10:12:39.619238313Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463888654Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/claude/</loc>
-        <lastmod>2026-12-30T10:12:39.619245156Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463898196Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/jms/</loc>
-        <lastmod>2026-12-30T10:12:39.619252469Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463906846Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/a2a/</loc>
-        <lastmod>2026-12-30T10:12:39.619258641Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463915158Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/loom/</loc>
-        <lastmod>2026-12-30T10:12:39.619264772Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463923644Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/wasm/</loc>
-        <lastmod>2026-12-30T10:12:39.619271274Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463932366Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/jdiameter/</loc>
-        <lastmod>2026-12-30T10:12:39.619277917Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463940997Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/mta/</loc>
-        <lastmod>2026-12-30T10:12:39.61928501Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463949183Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/mcp/</loc>
-        <lastmod>2026-12-30T10:12:39.619291823Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463958114Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/observability/</loc>
-        <lastmod>2026-12-30T10:12:39.619298806Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463967117Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/jakarta/</loc>
-        <lastmod>2026-12-30T10:12:39.61930606Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463976277Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/podman/</loc>
-        <lastmod>2026-12-30T10:12:39.619312812Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463984861Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/jvm/</loc>
-        <lastmod>2026-12-30T10:12:39.61933819Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.463993641Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/qute/</loc>
-        <lastmod>2026-12-30T10:12:39.619346756Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.464001758Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/opa/</loc>
-        <lastmod>2026-12-30T10:12:39.619353338Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.464009744Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/development/</loc>
-        <lastmod>2026-12-30T10:12:39.619359931Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.464018135Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/tracing/</loc>
-        <lastmod>2026-12-30T10:12:39.619366182Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.464040607Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/workflow/</loc>
-        <lastmod>2026-12-30T10:12:39.619373476Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.464061733Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/sqlite/</loc>
-        <lastmod>2026-12-30T10:12:39.619380349Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.464066959Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/maven/</loc>
-        <lastmod>2026-12-30T10:12:39.619387051Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.464071761Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/raspberrypi/</loc>
-        <lastmod>2026-12-30T10:12:39.619394175Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.464076562Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/gizmo/</loc>
-        <lastmod>2026-12-30T10:12:39.619400897Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.464081653Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/runtime/</loc>
-        <lastmod>2026-12-30T10:12:39.619408832Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.464088414Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/gpt/</loc>
-        <lastmod>2026-12-30T10:12:39.619415735Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.464092833Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/polaris/</loc>
-        <lastmod>2026-12-30T10:12:39.619422798Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.464096973Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/ide/</loc>
-        <lastmod>2026-12-30T10:12:39.619430162Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.464102236Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/gemini/</loc>
-        <lastmod>2026-12-30T10:12:39.619436905Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.464106767Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/reactive/</loc>
-        <lastmod>2026-12-30T10:12:39.619444689Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.464111084Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/development-tips/</loc>
-        <lastmod>2026-12-30T10:12:39.619451772Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.464115262Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/jfr/</loc>
-        <lastmod>2026-12-30T10:12:39.619459727Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.464120356Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/http/</loc>
-        <lastmod>2026-12-30T10:12:39.619467011Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.46412523Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/containers/</loc>
-        <lastmod>2026-12-30T10:12:39.619474044Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.464129602Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/gitlab/</loc>
-        <lastmod>2026-12-30T10:12:39.619481879Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.464133612Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/keycloak/</loc>
-        <lastmod>2026-12-30T10:12:39.619489273Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.464137827Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/pagination/</loc>
-        <lastmod>2026-12-30T10:12:39.619496767Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.464141823Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/mandrel/</loc>
-        <lastmod>2026-12-30T10:12:39.61950354Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.464146315Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/panache/</loc>
-        <lastmod>2026-12-30T10:12:39.619514059Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.464155364Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/event-driven/</loc>
-        <lastmod>2026-12-30T10:12:39.619521343Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.464160386Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/nodejs/</loc>
-        <lastmod>2026-12-30T10:12:39.619528757Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.464165444Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/jandex/</loc>
-        <lastmod>2026-12-30T10:12:39.619536061Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.464170156Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/micrometer/</loc>
-        <lastmod>2026-12-30T10:12:39.619542452Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.464174912Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/coding-agents/</loc>
-        <lastmod>2026-12-30T10:12:39.619549305Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.464179963Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/langchain4j/</loc>
-        <lastmod>2026-12-30T10:12:39.619556118Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.464184519Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/semeru/</loc>
-        <lastmod>2026-12-30T10:12:39.619562991Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.46418887Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/security/</loc>
-        <lastmod>2026-12-30T10:12:39.619569844Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.464193207Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/database/</loc>
-        <lastmod>2026-12-30T10:12:39.619577057Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.464197117Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/jackson/</loc>
-        <lastmod>2026-12-30T10:12:39.61958386Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.464201514Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/codestarts/</loc>
-        <lastmod>2026-12-30T10:12:39.619591755Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.464206018Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/hacktoberfest/</loc>
-        <lastmod>2026-12-30T10:12:39.619608967Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.464210767Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/podcast/</loc>
-        <lastmod>2026-12-30T10:12:39.619616191Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.464215074Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/skill/</loc>
-        <lastmod>2026-12-30T10:12:39.619623584Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.464219946Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/iceberg/</loc>
-        <lastmod>2026-12-30T10:12:39.619631239Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.464224127Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/json/</loc>
-        <lastmod>2026-12-30T10:12:39.619638392Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.464228421Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/jpa/</loc>
-        <lastmod>2026-12-30T10:12:39.619646547Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.46423289Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/prometheus/</loc>
-        <lastmod>2026-12-30T10:12:39.619653921Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.464237456Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/gc/</loc>
-        <lastmod>2026-12-30T10:12:39.619661495Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.464242074Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/patternfly/</loc>
-        <lastmod>2026-12-30T10:12:39.61966933Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.464246095Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/introduction/</loc>
-        <lastmod>2026-12-30T10:12:39.619677025Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.464251428Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/retry/</loc>
-        <lastmod>2026-12-30T10:12:39.619684158Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.464255899Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/sentry/</loc>
-        <lastmod>2026-12-30T10:12:39.619691241Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.46426053Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/rest/</loc>
-        <lastmod>2026-12-30T10:12:39.619698655Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.464265271Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/quarkus-insights/</loc>
-        <lastmod>2026-12-30T10:12:39.61970644Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.464269817Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/microprofile/</loc>
-        <lastmod>2026-12-30T10:12:39.619713433Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.464274353Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/virtual-threads/</loc>
-        <lastmod>2026-12-30T10:12:39.619720185Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.464279026Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/lts/</loc>
-        <lastmod>2026-12-30T10:12:39.619726928Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.464283541Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/llm/</loc>
-        <lastmod>2026-12-30T10:12:39.61973359Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.464288029Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/windows/</loc>
-        <lastmod>2026-12-30T10:12:39.619740193Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.464292669Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/oidc/</loc>
-        <lastmod>2026-12-30T10:12:39.619747005Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.464297238Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/serialization/</loc>
-        <lastmod>2026-12-30T10:12:39.619767123Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.464301498Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/async/</loc>
-        <lastmod>2026-12-30T10:12:39.619774978Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.464306074Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/performance/</loc>
-        <lastmod>2026-12-30T10:12:39.619781109Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.464310286Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/awards/</loc>
-        <lastmod>2026-12-30T10:12:39.619787161Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.464314272Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/migration/</loc>
-        <lastmod>2026-12-30T10:12:39.619793172Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.464318539Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/build-time/</loc>
-        <lastmod>2026-12-30T10:12:39.619799965Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.464324311Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/vert-x/</loc>
-        <lastmod>2026-12-30T10:12:39.619806938Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.464328962Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/leyden/</loc>
-        <lastmod>2026-12-30T10:12:39.619812769Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.46433386Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/frontend/</loc>
-        <lastmod>2026-12-30T10:12:39.61981872Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.464338314Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/cryostat/</loc>
-        <lastmod>2026-12-30T10:12:39.619824831Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.464342824Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/tag/swagger-ui/</loc>
-        <lastmod>2026-12-30T10:12:39.619831694Z</lastmod>
+        <lastmod>2026-12-31T10:03:11.464347357Z</lastmod>
     </url>
     <url>
         <loc>https://quarkus.io/blog/</loc>
